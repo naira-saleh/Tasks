@@ -1,0 +1,5 @@
+Do-while loop:is a loop that execute its block of code first and check the condition.
+if the condition is true it repeats the code,if the condition is false the loop stops
+
+Arrays:is a data structure that stored an ordered collection of values 
+that each value has an index that starts from 0
